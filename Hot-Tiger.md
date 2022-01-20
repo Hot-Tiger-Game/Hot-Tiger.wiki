@@ -6,7 +6,7 @@
 
 
 
-## INVESTMENT MODEL
+# INVESTMENT MODEL
 
 * Buy skins and characters for cryptocurrency
 
@@ -16,7 +16,7 @@
 
 
 
-## Security
+# Security
 
 * The platform is built on a new generation blockchain, all transactions are secure
 
