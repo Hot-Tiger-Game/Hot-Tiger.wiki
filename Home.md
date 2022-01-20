@@ -1,4 +1,4 @@
-# ## Welcome to the Hot-Tiger wiki!
+# Welcome to the Hot-Tiger wiki!
 
 Maxim Levoshin (Russia), PhD in Computer Science, together with Ivan Sidelnikov (Russia), investor, and Monopolist Holdings Limited (Hong Kong) announced the release of a decentralized GameFi play-2-earn blockchain network - Hot Tiger. Tokens will be released on 02.02.2022!
 
